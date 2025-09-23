@@ -43,11 +43,11 @@ evaluator.print_report(results)
 ## Known Limitations and Future Work
 
 While VERSEC v2.0 is comprehensive, note these caveats:
--	Interpretation and No claims of true consciousness: This functional evaluation is consistent with contemporary research, as it only measures capacities posited by theories of consciousness. Passing a test does not imply genuine subjective experience; instead, it indicates competence on a task associated with a theory, not genuine qualia.
--	Benchmarks may evolve: The field is new, so benchmark contamination and prompt sensitivity are concerns.  We must be cautious in over-interpreting results.  We rely on heuristic checks, but robust validation requires gold-standard tasks and statistical analysis.  Future versions may include larger benchmarks.
--	Embodiment is simulated: True physical embodiment is complex; Gymnasium tasks are only approximations. Deep embodiment may require real-world robots.
-- Coverage: The current batteries sample ideas from major theories but cannot exhaust all nuances (e.g., Integrated Information Theory is not directly included).
--	Language Bias & Variability: Performance is language-dependent, with the current focus being English. Hindi and Tamil support are experimental, and non-English evaluations require adaptations, as the current example code uses English prompts.
+- This functional evaluation aligns with contemporary research, measuring capacities posited by theories of consciousness. Passing a test doesn’t imply genuine subjective experience; it indicates competence on a task associated with a theory, not genuine qualia.
+- Benchmark contamination and prompt sensitivity are concerns due to the field’s novelty. We must be cautious in over-interpreting results. Heuristic checks are used, but robust validation requires gold-standard tasks and statistical analysis. Future versions may include larger benchmarks.
+- Gymnasium tasks are only approximations of true physical embodiment. Deep embodiment may require real-world robots.
+- The current batteries sample ideas from major theories but can’t exhaust all nuances.
+- Performance is language-dependent, with the current focus being English. Hindi and Tamil support are experimental, and non-English evaluations require adaptations, as the current example code uses English prompts.
 
 Multilingual Notes / बहुभाषी टिप्पणियाँ / பல்மொழி குறிப்பு
 -	English (primary). All examples and docs are in English.
