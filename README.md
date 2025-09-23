@@ -1,8 +1,14 @@
 # VERSEC v2.0 — Verification of Emergent Representations, Signals & Correlates
 
-This is a Consciousness Evaluation Protocol toolkit for **evaluating AI systems on indicators of consciousness-like behaviors**. It is designed to run completely locally (e.g., in a Docker container) using HuggingFace Transformers (PyTorch) and open models (Qwen2.5-7B, LLaMA 3, Mistral, etc.). **No API keys or proprietary weights are included or required.**
+This toolkit evaluates AI systems on indicators of consciousness-like behaviours. It runs locally using **HuggingFace Transformers (PyTorch)** and **open models (Qwen2.5-7B, LLaMA 3, Mistral, etc.)**. No API keys or proprietary weights are required.
 
-This is a local, Dockerized, open-weight evaluation kit. It **does not detect consciousness**; it collects functional evidence across nine batteries (described below).
+This repository **implements a comprehensive protocol to evaluate AI systems** on multi-theory indicators of consciousness-like properties. It uses open-source AI models and runs entirely locally in Docker. Nine evaluation batteries are provided, each grounded in cognitive neuroscience theories of consciousness.
+
+For example, reportability & metacognition tasks probe the model’s ability to reflect on and report its own internal processes, while Global Workspace tests examine whether information is broadcast globally across modules. Each evaluation dimension is linked to established theories or experimental protocols in consciousness research.
+
+It also **supports perturbation and patching of hidden activations**, enabling controlled interventions. An integrated Gymnasium adapter provides embodied sensorimotor tasks, reflecting the importance of embodiment in cognition. A weighted indicator report card aggregates results across batteries into a score profile. All code is Apache‑2.0 licensed and the documentation CC‑BY‑NC 4.0, with authorship credited to Blisse Code.
+
+However, it **does not detect consciousness**; it only collects functional evidence across nine batteries (described below).
 
 ## Installation & Usage
 ```
