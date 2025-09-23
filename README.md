@@ -34,7 +34,7 @@ evaluator.print_report(results)
 - **Scoring Report Card:** Aggregates results into weighted scores along each indicator dimension, providing an interpretable “consciousness scorecard.”
 
 
-**Known Limitations and Future Work**
+## Known Limitations and Future Work
 
 While VERSEC v2.0 is comprehensive, note these caveats:
 -	Interpretation and No claims of true consciousness: This functional evaluation is consistent with contemporary research, as it only measures capacities posited by theories of consciousness. Passing a test does not imply genuine subjective experience; instead, it indicates competence on a task associated with a theory, not genuine qualia.
@@ -52,7 +52,7 @@ Multilingual Notes / बहुभाषी टिप्पणियाँ / ப�
 _Disclaimer: This toolkit is for research and analysis only, not for any product deployment or as evidence of sentience. Scores are heuristic indicators, grounded in theory, but not proofs of consciousness. We document these limitations clearly. Users are encouraged to read the theoretical references (e.g., Butlin et al., 2023; Li et al., 2025) and contribute improvements or new tests._
 
 
-**References**
+## References
 
 Key references for our design include:
 -	Butlin et al. (2023) – “Consciousness in AI: Insights from the Science of Consciousness” (indicator properties from GNWT, RPT, HOT, PP, AST).
