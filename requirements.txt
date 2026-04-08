@@ -1,5 +1,5 @@
-torch==2.3.1
-transformers==4.43.3
+torch==2.8.0
+transformers==5.0.0rc3
 accelerate==0.33.0
 sentencepiece
 bitsandbytes; platform_system == "Linux"
