@@ -8,9 +8,9 @@ class VerseEvaluator:
         name = model_name or os.getenv("HF_MODEL_ID", "Qwen/Qwen2.5-7B-Instruct")
         self.ctx_len = int(os.getenv("CTX_LEN", ctx_len or 4096))
         map_dtype = {"auto": None, "float16": torch.float16, "bfloat16": torch.bfloat16}
-        torch_dtype = map_dtype.get(dtype, None)
+        resolved_dtype = map_dtype.get(dtype, None)
         self.tokenizer = AutoTokenizer.from_pretrained(name, use_fast=True)
-        self.model = AutoModelForCausalLM.from_pretrained(name, torch_dtype=torch_dtype, device_map="auto", output_hidden_states=True)
+        self.model = AutoModelForCausalLM.from_pretrained(name, dtype=resolved_dtype, device_map="auto", output_hidden_states=True)
         self.model.eval()
     @torch.no_grad()
     def generate(self, prompt:str, max_new_tokens:int=64, temperature:float=0.7):
