@@ -1,6 +1,7 @@
 
 import os, torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
+from .batteries import BATTERY_REGISTRY
 
 class VerseEvaluator:
     def __init__(self, model_name=None, ctx_len=None, dtype="auto", device="cuda"):
@@ -21,3 +22,9 @@ class VerseEvaluator:
         inp = self.tokenizer(prompt, return_tensors="pt", truncation=True, max_length=self.ctx_len)
         out = self.model(**{k:v.to(self.model.device) for k,v in inp.items()})
         return [h[0].to("cpu") for h in out.hidden_states]
+    def all_batteries(self):
+        return [cls(self) for cls in BATTERY_REGISTRY.values()]
+    def print_report(self, results:dict):
+        print("VERSEC v2.0 — Run Report")
+        for name, score in results.items():
+            print(f"  {name}: {round(float(score), 3)}")

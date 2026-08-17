@@ -1,5 +1,10 @@
 cff-version: 1.2.0
-title: VERSEC v2.0
+message: "If you use this software, please cite it as below."
+title: "VERSEC: Verification of Emergent Representations, Signals & Correlates"
+version: 2.0.0
+date-released: "2026-08-17"
+repository-code: "https://github.com/blisse-code/versec"
+license: Apache-2.0
 authors:
   - family-names: Banerjee
     given-names: Chiranjeet
