@@ -1,6 +1,16 @@
 # Changelog
 
-Every version is published as a GitHub release when a merge changes the version in `VERSION` (`.github/workflows/auto-release.yml`). Add a `## <version>` section here in the same change.
+Every version is published as a GitHub release when a merge changes `version:` in `CITATION.cff` (`.github/workflows/auto-release.yml`). Add a `## <version>` section here in the same change.
+
+## 2.0.0
+
+Release numbering now follows `version:` in `CITATION.cff` (2.0.0, date-released 2026-08-17), the version the README and citation already name ("VERSEC v2.0"). This release contains everything in 0.1.0 below; the code is unchanged since then apart from patched dependency versions.
+
+- Nine evaluation batteries grounded in theories of consciousness: Reportability/Metacognition, theory-specific indicators (GNWT, RPT, HOT, PP, AST), Global Broadcasting, Recurrent Processing, Attention Schema, Predictive Processing, Perturbational Complexity, Embodiment (via Gymnasium) and Unreportable Influence.
+- Hidden-activation probing: `VerseEvaluator.trace_hidden()` captures per-layer hidden states, and `verse_eval/geometry.py` compares them (subspace projection, linear CKA, RSA, tangent alignment).
+- A scoring report card (`scripts/render_report.py`), read with `docs/DECISION_RUBRIC.md`.
+- Runs locally with HuggingFace Transformers and open models (default `Qwen/Qwen2.5-7B-Instruct`), through Docker or Docker Compose; no API keys or bundled weights.
+- It collects functional evidence only and does not detect consciousness. Activation patching and injected-perturbation hooks are not implemented yet (see `GAPS.md`).
 
 ## 0.1.0
 
